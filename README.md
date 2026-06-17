@@ -1,4 +1,4 @@
-# Rajya Sabha Debates — Markdown Archive (1952–2025)
+# Rajya Sabha Debates (1952–2025)
 
 A plain-text archive of the official **Rajya Sabha** (Council of States — the upper house of the Parliament of India) debates, covering 1952 (the first session of the Council of States) through 2025. The debates are published by Parliament only as scanned PDFs, which are hard to search and analyse at scale. This repository repackages them as searchable **Markdown**, with **one file per calendar year**, compiled from **5,603 source PDFs** (one per sitting day's Official Report).
 
